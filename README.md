@@ -7,10 +7,10 @@ This is the back-end extension of my Assignment 1 front-end project.
 
 ## Student Details
 
-- **Name:** Saad Elahi
+- **Name:** Saad Arifin
 - **Student ID:** 21378648
+- **Email:** searifin@lancashire.ac.uk
 - **Module:** CO1707 – Web Technologies
-- **Vesta URL:** `https://vesta.uclan.ac.uk/~se21378648/`
 
 ---
 
@@ -18,19 +18,10 @@ This is the back-end extension of my Assignment 1 front-end project.
 
 | Field | Value |
 |-------|-------|
-| Email | se21378648@uclan.ac.uk |
+| Email | searifin@lancashire.ac.uk |
 | Password | Test1234 |
 
 > If the above does not work, please use register.php to create a new account.
-
----
-
-## How to Run (Vesta)
-
-1. Upload all files to public_html on Vesta
-2. Import assignment2_fixed.sql using phpMyAdmin
-3. Open db.php and update with your Vesta credentials
-4. Visit https://vesta.uclan.ac.uk/~se21378648/
 
 ---
 
@@ -150,6 +141,6 @@ https://github.com/11els899r-create/CO1707-Ulan-Emporium
 
 ## Notes
 
-- No real payment is processed — checkout just saves the order to the database
+- No payment is processed — checkout just saves the order to the database
 - The video demo is submitted separately on Blackboard
 

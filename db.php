@@ -28,3 +28,5 @@ function getDB(): mysqli {
     }
     return $conn;
 }
+
+
