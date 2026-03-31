@@ -1,0 +1,2 @@
+# Route 404 errors to custom page
+ErrorDocument 404 /404.php
